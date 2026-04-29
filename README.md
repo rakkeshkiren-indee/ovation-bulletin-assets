@@ -1,0 +1,1 @@
+# ovation-bulletin-assets
